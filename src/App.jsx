@@ -193,20 +193,24 @@ function App() {
 
                 {/* First Paragraph */}
                 <p>
-                  India’s aviation industry is soaring—literally. With rapid expansion of commercial airlines, regional connectivity schemes, cargo aviation, and MRO (Maintenance, Repair & Overhaul) facilities, the demand for skilled aircraft Engineering professionals has never been higher. The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute is designed to prepare you for leadership and technical roles at the heart of this fast-growing industry.
+                  India’s aviation industry is growing at an unprecedented pace, creating strong demand for skilled aircraft maintenance professionals. With expanding airline fleets, new airports, MRO facilities, and stricter safety regulations, the need for trained experts in aircraft maintenance and Engineering has never been greater.
                 </p>
+                <p>The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute prepares students for technical and leadership roles at the heart of the aviation industry. Aircraft do not fly on pilots alone—safe and efficient operations depend on precise maintenance planning, regulatory compliance, and expert management.</p>
 
-                <p>
-                  Aircraft don’t just fly on pilots alone—they rely on precision, planning, safety, and expert maintenance Engineering behind the scenes.In today’s Indian aviation scenario:
-                </p>
+                <p>Aircraft Maintenance Engineering (AME) is a license-based profession responsible for the inspection, maintenance, repair, and certification of aircraft, ensuring the safety of aircraft and passengers. Licensed AMEs are required across civil and government aviation sectors in India and abroad, making it a global career.</p>
+
+                <h2>About the AME course</h2>
+                <p>The AME program combines technical aircraft knowledge with management and regulatory training. Students gain expertise in:</p>
 
                 {/* Highlighted List */}
                 <Row className="amm-points-grid mb-4">
                   {[
-                    "India is one of the fastest-growing aviation markets in the world",
-                    "Airlines are expanding fleets at record speed",
-                    "New airports, MRO hubs, and aviation services are opening across the country",
-                    "Safety regulations and compliance standards are becoming more stringent"
+                    "Aircraft maintenance planning and documentation",
+                    "Aviation safety and quality systems",
+                    "Maintenance operations and logistics",
+                    "DGCA and international aviation regulations",
+                    "Airline and MRO management practices",
+                    "Career Opportunities"
                   ].map((point, idx) => (
                     <Col md={6} key={idx} className="mb-3">
                       <div className="amm-point shadow-sm p-3 rounded-3 d-flex align-items-start">
@@ -218,11 +222,16 @@ function App() {
                 </Row>
 
                 <p>
-                  This has created a massive need for professionals who understand both aircraft maintenance Engineering and aviation management—people who can ensure safety, efficiency, cost control, and regulatory compliance.That’s exactly where Aircraft Maintenance Engineering professionals come in.
+                  Graduates can work with airlines, MRO organizations, aircraft and parts manufacturing companies, aviation authorities, airports, training institutes, flying clubs, and civil or defence aviation services—wherever aircraft operate, skilled professionals are essential.
                 </p>
+                <h2>Why Jawaharlal Aviation Institute?</h2>
+                <p>Located in Lakkidi near Ottappalam, Kerala, Jawaharlal Aviation Institute operates under the prestigious Nehru Group of Institutions. With an industry-focused curriculum, experienced faculty, and strong academic support, the institute is among the most trusted aviation institutes in South India.</p>
+                <br />
+                <h2>Admissions Open</h2>
+                <h5 className="text-center">Begin your aviation journey with confidence and become part of India’s growing aviation future.</h5>
 
                 {/* About the Course */}
-                <h3 className="mb-3 text-primary">About the Aircraft Maintenance Engineering Course</h3>
+                {/* <h3 className="mb-3 text-primary">About the Aircraft Maintenance Engineering Course</h3>
                 <p>The AME course blends technical knowledge of aircraft systems with management, planning, and regulatory understanding. Students gain insight into:</p>
                 <ul className="amm-points row">
                   {[
@@ -238,9 +247,9 @@ function App() {
                       </li>
                     </Col>
                   ))}
-                </ul>
+                </ul> */}
 
-                <h3 className="mt-5 mb-3 text-primary">This course opens doors to careers in</h3>
+                {/* <h3 className="mt-5 mb-3 text-primary">This course opens doors to careers in</h3>
                 <ul className="amm-points row">
                   {[
                     "Airlines",
@@ -255,9 +264,9 @@ function App() {
                       </li>
                     </Col>
                   ))}
-                </ul>
+                </ul> */}
 
-                <h3 className="mt-5 mb-3 text-primary">Why Choose Jawaharlal Aviation Institute?</h3>
+                {/* <h3 className="mt-5 mb-3 text-primary">Why Choose Jawaharlal Aviation Institute?</h3>
                 <p>
                   <strong>The Best Aviation Institute in Kerala & South India.</strong> <br />
                   Jawaharlal Aviation Institute stands tall as a leader in aviation education, operating under the prestigious Nehru Group of Institutions—a name trusted for academic excellence and professional training.
@@ -279,19 +288,19 @@ function App() {
                       </li>
                     </Col>
                   ))}
-                </ul>
+                </ul> */}
 
-                <p>
+                {/* <p>
                   Build a Career Where Safety Meets Leadership <br />
                   Aircraft Maintenance Engineering is not just a course—it’s a career pathway into one of the most respected and future-proof industries. If you’re passionate about aviation, technology, and leadership, this program gives you the edge the industry demands.
-                </p>
+                </p> */}
 
-                <p className="text-center"><strong>Admissions Open – Take Off with Confidence</strong><br />
-                  Seats are limited. The aviation industry is waiting for skilled professionals like you.</p>
-                <br />
-                <p className="text-center"><strong>Join Jawaharlal Aviation Institute today and become part of India’s aviation growth story.</strong></p>
-                <br />
-                <h4 className="text-center">Apply Now | Enquire Today | Start Your Aviation Journey</h4>
+                {/* <p className="text-center"><strong>Admissions Open – Take Off with Confidence</strong><br />
+                  Seats are limited. The aviation industry is waiting for skilled professionals like you.</p> */}
+                {/* <br /> */}
+                {/* <p className="text-center"><strong>Join Jawaharlal Aviation Institute today and become part of India’s aviation growth story.</strong></p> */}
+                {/* <br /> */}
+                {/* <h4 className="text-center">Apply Now | Enquire Today | Start Your Aviation Journey</h4> */}
               </div>
             </Col>
           </Row>
