@@ -52,7 +52,7 @@ function App() {
             <div className="contact-item">
               <span className="icon">📍</span>
               <div>
-                <small className="text-dark">Location :</small>
+                <small className="text-dark">Location :</small><br />
                 <a
                   href="https://maps.app.goo.gl/6WnE1p1ESKfzMgkh8"
                   target="_blank"
@@ -73,8 +73,14 @@ function App() {
             <div className="contact-item">
               <span className="icon">📞</span>
               <div>
-                <small className="text-dark">Phone :</small>
-                <strong>+91 9605 771 555<br />0466 234 4800</strong>
+                <small className="text-dark">Phone :</small><br />
+                <a
+                  href="tel:+919605000005"
+                  className="number fw-bold"
+                  style={{ fontSize: '15px' }}
+                >
+                  +91 - 9605000005
+                </a>
               </div>
             </div>
 
@@ -83,12 +89,12 @@ function App() {
             <div className="contact-item">
               <span className="icon">✉️</span>
               <div>
-                <small className="text-dark">Email :</small>
+                <small className="text-dark">NGI Admission Enquiry :</small><br />
                 <a
-                  href="mailto:jawaharlalaviationinstitute@gmail.com"
+                  href="mailto:admissionenquiry@nehrucolleges.com"
                   className="email-link"
                 >
-                  <strong>jawaharlalaviationinstitute@gmail.com</strong>
+                  <strong>admissionenquiry@nehrucolleges.com</strong>
                 </a>
               </div>
             </div>
@@ -110,6 +116,7 @@ function App() {
                 <h1>
                   Aircraft Maintenance <br /> Engineering
                 </h1>
+                <h5 className="text-light"> Your Gateway to a High-Demand Aviation Career Starts here</h5>
                 {/* <p>
                   Build a high-flying career in aviation with industry-ready
                   Aircraft Maintenance Engineering programs.
@@ -172,82 +179,111 @@ function App() {
         </Container>
       </section> */}
 
-      {/* ===== AIRCRAFT MAINTENANCE MANAGEMENT COURSE SECTION ===== */}
-      <section className="amm-section">
+      <section className="amm-section py-5">
         <Container>
           <Row className="justify-content-center">
             <Col lg={10}>
-              <div className="about-card">
-                <h2>Shape the Future of Aviation with Aircraft Maintenance Management</h2>
-                <p className="lead-text">
+              <div className="about-card shadow-lg p-4 rounded-4">
+                <h2 className="gradient-text text-center mb-4">
+                  Shape the Future of Aviation with Aircraft Maintenance Engineering
+                </h2>
+                {/* <p className="lead-text text-center mb-5">
                   Your Gateway to a High-Demand Aviation Career Starts here
-                </p>
+                </p> */}
+
+                {/* First Paragraph */}
                 <p>
-                  India’s aviation industry is soaring—literally. With rapid expansion of commercial airlines, regional connectivity schemes, cargo aviation, and MRO (Maintenance, Repair & Overhaul) facilities, the demand for skilled aircraft maintenance professionals has never been higher. The Aircraft Maintenance Management (AMM) Course at Jawaharlal Aviation Institute is designed to prepare you for leadership and technical roles at the heart of this fast-growing industry.
+                  India’s aviation industry is soaring—literally. With rapid expansion of commercial airlines, regional connectivity schemes, cargo aviation, and MRO (Maintenance, Repair & Overhaul) facilities, the demand for skilled aircraft Engineering professionals has never been higher. The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute is designed to prepare you for leadership and technical roles at the heart of this fast-growing industry.
                 </p>
+
                 <p>
-                  Aircraft don’t just fly on pilots alone—they rely on precision, planning, safety, and expert maintenance management behind the scenes.In today’s Indian aviation scenario:
+                  Aircraft don’t just fly on pilots alone—they rely on precision, planning, safety, and expert maintenance Engineering behind the scenes.In today’s Indian aviation scenario:
                 </p>
-                <ul className="amm-points">
-                  <li>India is one of the fastest-growing aviation markets in the world</li>
-                  <li>Airlines are expanding fleets at record speed</li>
-                  <li>New airports, MRO hubs, and aviation services are opening across the country</li>
-                  <li>Safety regulations and compliance standards are becoming more stringent</li>
+
+                {/* Highlighted List */}
+                <Row className="amm-points-grid mb-4">
+                  {[
+                    "India is one of the fastest-growing aviation markets in the world",
+                    "Airlines are expanding fleets at record speed",
+                    "New airports, MRO hubs, and aviation services are opening across the country",
+                    "Safety regulations and compliance standards are becoming more stringent"
+                  ].map((point, idx) => (
+                    <Col md={6} key={idx} className="mb-3">
+                      <div className="amm-point shadow-sm p-3 rounded-3 d-flex align-items-start">
+                        <i className="bi bi-check-circle-fill text-success fs-4 me-3"></i>
+                        <span>{point}</span>
+                      </div>
+                    </Col>
+                  ))}
+                </Row>
+
+                <p>
+                  This has created a massive need for professionals who understand both aircraft maintenance Engineering and aviation management—people who can ensure safety, efficiency, cost control, and regulatory compliance.That’s exactly where Aircraft Maintenance Engineering professionals come in.
+                </p>
+
+                {/* About the Course */}
+                <h3 className="mb-3 text-primary">About the Aircraft Maintenance Engineering Course</h3>
+                <p>The AME course blends technical knowledge of aircraft systems with management, planning, and regulatory understanding. Students gain insight into:</p>
+                <ul className="amm-points row">
+                  {[
+                    "Aircraft maintenance planning and documentation",
+                    "Aviation safety and quality systems",
+                    "Maintenance operations and logistics",
+                    "Regulatory frameworks (DGCA & international standards)",
+                    "Airline and MRO management practices"
+                  ].map((item, idx) => (
+                    <Col md={6} key={idx} className="mb-3">
+                      <li className="amm-point shadow-sm p-3 rounded-3">
+                        <i className="bi bi-gear-fill text-primary me-2"></i> {item}
+                      </li>
+                    </Col>
+                  ))}
                 </ul>
-                <p>
-                  This has created a massive need for professionals who understand both aircraft maintenance and aviation management—people who can ensure safety, efficiency, cost control, and regulatory compliance.That’s exactly where Aircraft Maintenance Management professionals come in.
-                </p>
 
-                <h3>About the Aircraft Maintenance Management Course</h3>
-                <p>
-                  The AMM course blends technical knowledge of aircraft systems with management, planning, and regulatory understanding. Students gain insight into:
-                </p>
-                <ul className="amm-points">
-                  <li>Aircraft maintenance planning and documentation</li>
-                  <li>Aviation safety and quality systems</li>
-                  <li>Maintenance operations and logistics</li>
-                  <li>Regulatory frameworks (DGCA & international standards)</li>
-                  <li>Airline and MRO management practices</li>
+                <h3 className="mt-5 mb-3 text-primary">This course opens doors to careers in</h3>
+                <ul className="amm-points row">
+                  {[
+                    "Airlines",
+                    "MRO organizations",
+                    "Airport operations",
+                    "Aviation safety & quality departments",
+                    "Aviation consulting and management roles"
+                  ].map((career, idx) => (
+                    <Col md={6} key={idx} className="mb-3">
+                      <li className="amm-point shadow-sm p-3 rounded-3">
+                        <i className="bi bi-person-badge-fill text-primary me-2"></i> {career}
+                      </li>
+                    </Col>
+                  ))}
                 </ul>
 
-                <h3>
-                  This course opens doors to careers in
-                </h3>
-                <ul className="amm-points">
-                  <li>Airlines
-
-                  </li>
-                  <li> MRO organizations
-
-                  </li>
-                  <li>  Airport operations
-
-                  </li>
-                  <li>  Aviation safety & quality departments
-
-                  </li>
-                  <li> Aviation consulting and management roles</li>
-                </ul>
-
-                <h3>Why Choose Jawaharlal Aviation Institute?</h3>
+                <h3 className="mt-5 mb-3 text-primary">Why Choose Jawaharlal Aviation Institute?</h3>
                 <p>
-                  <strong>The Best Aviation Institute in Kerala & South India.</strong> <br /> Jawaharlal Aviation Institute stands tall as a leader in aviation education, operating under the prestigious Nehru Group of Institutions—a name trusted for academic excellence and professional training.
-
+                  <strong>The Best Aviation Institute in Kerala & South India.</strong> <br />
+                  Jawaharlal Aviation Institute stands tall as a leader in aviation education, operating under the prestigious Nehru Group of Institutions—a name trusted for academic excellence and professional training.
                 </p>
                 <p><strong>Location:</strong> Lakkidi, near Ottappalam, Kerala <br />A peaceful, well-connected campus ideal for focused learning and professional growth.</p>
                 <p>What Sets Us Apart:</p>
-                <ul className="amm-points">
-                  <li>Industry-relevant curriculum aligned with current aviation standards</li>
-                  <li>Experienced faculty with real-world aviation exposure</li>
-                  <li>Strong academic foundation backed by the Nehru Group legacy
-                  </li>
-                  <li>Career-oriented training with a focus on employability</li>
-                  <li>One of the most trusted aviation institutes in South India</li>
+
+                <ul className="amm-points row">
+                  {[
+                    "Industry-relevant curriculum aligned with current aviation standards",
+                    "Experienced faculty with real-world aviation exposure",
+                    "Strong academic foundation backed by the Nehru Group legacy",
+                    "Career-oriented training with a focus on employability",
+                    "One of the most trusted aviation institutes in South India"
+                  ].map((item, idx) => (
+                    <Col md={6} key={idx} className="mb-3">
+                      <li className="amm-point shadow-sm p-3 rounded-3">
+                        <i className="bi bi-star-fill text-warning me-2"></i> {item}
+                      </li>
+                    </Col>
+                  ))}
                 </ul>
 
                 <p>
                   Build a Career Where Safety Meets Leadership <br />
-                  Aircraft Maintenance Management is not just a course—it’s a career pathway into one of the most respected and future-proof industries. If you’re passionate about aviation, technology, and leadership, this program gives you the edge the industry demands.
+                  Aircraft Maintenance Engineering is not just a course—it’s a career pathway into one of the most respected and future-proof industries. If you’re passionate about aviation, technology, and leadership, this program gives you the edge the industry demands.
                 </p>
 
                 <p className="text-center"><strong>Admissions Open – Take Off with Confidence</strong><br />
@@ -261,6 +297,7 @@ function App() {
           </Row>
         </Container>
       </section>
+
 
       {/* ===== FOOTER ===== */}
       <footer className="landing-footer">
