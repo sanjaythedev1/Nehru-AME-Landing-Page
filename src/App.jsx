@@ -50,28 +50,26 @@ function App() {
 
           <Nav className="ms-auto contact-info">
             <div className="contact-item">
-              <span className="icon">📍</span>
+              <span className="icon"><i className="fa-brands fa-whatsapp text-success "></i></span>
               <div>
-                <small className="text-dark">Location :</small><br />
+                <small className="text-dark">WhatsApp :</small><br />
                 <a
-                  href="https://maps.app.goo.gl/6WnE1p1ESKfzMgkh8"
+                  href="https://wa.me/918592884777"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="location-link"
+                  className="text-dark text-decoration-none"
                 >
-                  <strong>
-                    Jawahar Gardens,<br />
-                    Lakkidi, Palakkad
-                  </strong>
+                  <span className="whatsApp fw-bold">85928 84777</span>
+                  
                 </a>
               </div>
-            </div>
 
+            </div>
 
             <div className="divider" />
 
             <div className="contact-item">
-              <span className="icon">📞</span>
+              <span className="icon"><i class="fa-solid fa-phone text-primary"></i></span>
               <div>
                 <small className="text-dark">Phone :</small><br />
                 <a
@@ -87,7 +85,7 @@ function App() {
             <div className="divider" />
 
             <div className="contact-item">
-              <span className="icon">✉️</span>
+              <span className="icon"><i class="fa-solid fa-envelope text-danger"></i></span>
               <div>
                 <small className="text-dark">NGI Admission Enquiry :</small><br />
                 <a

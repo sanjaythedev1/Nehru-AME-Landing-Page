@@ -73,7 +73,9 @@
 .email-link:hover {
   text-decoration: underline;
 }
-
+.whatsApp{
+  color: var(--primary-dark);
+}
 /* ===== HERO ===== */
 .hero-section {
   position: relative;
