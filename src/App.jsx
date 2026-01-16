@@ -1,8 +1,12 @@
 import React, { useEffect } from "react";
-import { Container, Row, Col, Card, Navbar, Nav } from "react-bootstrap";
+import { Container, Row, Col, Card, Navbar, Nav, Image } from "react-bootstrap";
 import "./App.css";
 import im1 from './assets/Images/im1.jpeg';
 import im2 from './assets/Images/im2.jpeg';
+import ame1 from './assets/Images/ame1.jpg';
+import ame2 from './assets/Images/ame2.jpg';
+
+
 
 function App() {
   useEffect(() => {
@@ -33,72 +37,102 @@ function App() {
     return () => observer.disconnect();
   }, []);
 
+  // Nia chatboat
+  useEffect(() => {
+    const scriptId = "npf-chatbot-script";
+
+    if (!document.getElementById(scriptId)) {
+      const script = document.createElement("script");
+      script.id = scriptId;
+      script.type = "text/javascript";
+      script.async = true;
+      script.src =
+        "https://chatbot.in8.nopaperforms.com/en-gb/backend/bots/niaachtbtscpt.js/dad622c9f8ca4b2bb61b7b8eea37c27d/0fca52625bf54614b68c6a2512473068";
+
+      document.body.appendChild(script);
+    }
+  }, []);
+
 
   return (
     <>
+      
+
       {/* ===== HEADER ===== */}
-      <Navbar expand="lg" className="landing-header">
+      <Navbar expand="lg" className="landing-header bg-light py-3">
         <Container className="header-container">
+          {/* Logo */}
           <Navbar.Brand href="#">
             <div className="logo-wrapper">
-              <img
-                src="/MainLogo.png"
-                alt="Jawaharlal Aviation Institute Logo"
-              />
+              <img src="/MainLogo.png" alt="Jawaharlal Aviation Institute Logo" />
             </div>
           </Navbar.Brand>
 
-          <Nav className="ms-auto contact-info">
-            <div className="contact-item">
-              <span className="icon"><i className="fa-brands fa-whatsapp text-success "></i></span>
-              <div>
-                <small className="text-dark">WhatsApp :</small><br />
-                <a
-                  href="https://wa.me/918592884777"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-dark text-decoration-none"
-                >
-                  <span className="whatsApp fw-bold">85928 84777</span>
-                  
-                </a>
+          {/* Hamburger menu for mobile */}
+          <Navbar.Toggle aria-controls="header-contact" />
+
+          {/* Collapsible content */}
+          <Navbar.Collapse id="header-contact">
+            <Nav className="ms-auto contact-info flex-column flex-lg-row">
+              {/* WhatsApp */}
+              <div className="contact-item">
+                <span className="icon">
+                  <i className="fa-brands fa-whatsapp text-success"></i>
+                </span>
+                <div>
+                  <small className="text-dark">WhatsApp :</small>
+                  <br />
+                  <a
+                    href="https://wa.me/918592884777"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-dark text-decoration-none"
+                  >
+                    <span className="whatsApp fw-bold">85928 84777</span>
+                  </a>
+                </div>
               </div>
 
-            </div>
+              <div className="divider d-none d-lg-block" />
 
-            <div className="divider" />
-
-            <div className="contact-item">
-              <span className="icon"><i class="fa-solid fa-phone text-primary"></i></span>
-              <div>
-                <small className="text-dark">Phone :</small><br />
-                <a
-                  href="tel:+919605000005"
-                  className="number fw-bold"
-                  style={{ fontSize: '15px' }}
-                >
-                  +91 - 9605000005
-                </a>
+              {/* Phone */}
+              <div className="contact-item">
+                <span className="icon">
+                  <i className="fa-solid fa-phone text-primary"></i>
+                </span>
+                <div>
+                  <small className="text-dark">Phone :</small>
+                  <br />
+                  <a
+                    href="tel:+919605000005"
+                    className="number fw-bold"
+                    style={{ fontSize: "15px" }}
+                  >
+                    +91 - 9605000005
+                  </a>
+                </div>
               </div>
-            </div>
 
-            <div className="divider" />
+              <div className="divider d-none d-lg-block" />
 
-            <div className="contact-item">
-              <span className="icon"><i class="fa-solid fa-envelope text-danger"></i></span>
-              <div>
-                <small className="text-dark">NGI Admission Enquiry :</small><br />
-                <a
-                  href="mailto:admissionenquiry@nehrucolleges.com"
-                  className="email-link"
-                >
-                  <strong>admissionenquiry@nehrucolleges.com</strong>
-                </a>
+              {/* Email */}
+              <div className="contact-item">
+                <span className="icon">
+                  <i className="fa-solid fa-envelope text-danger"></i>
+                </span>
+                <div>
+                  <small className="text-dark">NGI Admission Enquiry :</small>
+                  <br />
+                  <a href="mailto:admissionenquiry@nehrucolleges.com" className="email-link">
+                    <strong>admissionenquiry@nehrucolleges.com</strong>
+                  </a>
+                </div>
               </div>
-            </div>
-          </Nav>
+            </Nav>
+          </Navbar.Collapse>
         </Container>
       </Navbar>
+
 
       {/* ===== HERO SECTION ===== */}
       <section className="hero-section">
@@ -141,6 +175,8 @@ function App() {
           </Container>
         </div>
       </section>
+      {/* Nia chatboat */}
+      <div class="npf_chatbots" data-w="0fca52625bf54614b68c6a2512473068" style={{ display: 'none' }}></div>
 
       {/* ===== PARALLAX ===== */}
       <section
@@ -197,11 +233,11 @@ function App() {
 
                 <p>Aircraft Maintenance Engineering (AME) is a license-based profession responsible for the inspection, maintenance, repair, and certification of aircraft, ensuring the safety of aircraft and passengers. Licensed AMEs are required across civil and government aviation sectors in India and abroad, making it a global career.</p>
 
-                <h2>About the AME course</h2>
-                <p>The AME program combines technical aircraft knowledge with management and regulatory training. Students gain expertise in:</p>
+                <h2>About AME Course (Aircraft Maintenance Engineering)</h2>
+                {/* <p>The AME program combines technical aircraft knowledge with management and regulatory training. Students gain expertise in:</p> */}
 
                 {/* Highlighted List */}
-                <Row className="amm-points-grid mb-4">
+                {/* <Row className="amm-points-grid mb-4">
                   {[
                     "Aircraft maintenance planning and documentation",
                     "Aviation safety and quality systems",
@@ -217,95 +253,210 @@ function App() {
                       </div>
                     </Col>
                   ))}
-                </Row>
+                </Row> */}
 
-                <p>
+                {/* <p>
                   Graduates can work with airlines, MRO organizations, aircraft and parts manufacturing companies, aviation authorities, airports, training institutes, flying clubs, and civil or defence aviation services—wherever aircraft operate, skilled professionals are essential.
                 </p>
                 <h2>Why Jawaharlal Aviation Institute?</h2>
                 <p>Located in Lakkidi near Ottappalam, Kerala, Jawaharlal Aviation Institute operates under the prestigious Nehru Group of Institutions. With an industry-focused curriculum, experienced faculty, and strong academic support, the institute is among the most trusted aviation institutes in South India.</p>
                 <br />
                 <h2>Admissions Open</h2>
-                <h5 className="text-center">Begin your aviation journey with confidence and become part of India’s growing aviation future.</h5>
+                <h5 className="text-center">Begin your aviation journey with confidence and become part of India’s growing aviation future.</h5> */}
+                <Row>
+                  <Col sm={12} md={6}>
+                    <p className="text-center text-md-start fw-bold">Aircraft Maintenance Engineering (AME) is a unique and highly respected career in aviation that focuses on keeping aircraft safe, reliable, and ready to fly. AME professionals are responsible for inspecting, maintaining, and repairing aircraft, and most importantly, certifying that an aircraft is fit to fly. In fact, no aircraft can take off without approval from a licensed Aircraft Maintenance Engineer.</p>
+                  </Col>
+                  <Col sm={12} md={6}>
+                    <Image
+                      src={ame1}
+                      alt="Aircraft Maintenance Engineering"
+                      fluid
+                      className="ame-image"
+                    />
+                  </Col>
+                </Row>
 
-                {/* About the Course */}
-                {/* <h3 className="mb-3 text-primary">About the Aircraft Maintenance Engineering Course</h3>
-                <p>The AME course blends technical knowledge of aircraft systems with management, planning, and regulatory understanding. Students gain insight into:</p>
-                <ul className="amm-points row">
-                  {[
-                    "Aircraft maintenance planning and documentation",
-                    "Aviation safety and quality systems",
-                    "Maintenance operations and logistics",
-                    "Regulatory frameworks (DGCA & international standards)",
-                    "Airline and MRO management practices"
-                  ].map((item, idx) => (
-                    <Col md={6} key={idx} className="mb-3">
-                      <li className="amm-point shadow-sm p-3 rounded-3">
-                        <i className="bi bi-gear-fill text-primary me-2"></i> {item}
-                      </li>
-                    </Col>
-                  ))}
-                </ul> */}
 
-                {/* <h3 className="mt-5 mb-3 text-primary">This course opens doors to careers in</h3>
-                <ul className="amm-points row">
-                  {[
-                    "Airlines",
-                    "MRO organizations",
-                    "Airport operations",
-                    "Aviation safety & quality departments",
-                    "Aviation consulting and management roles"
-                  ].map((career, idx) => (
-                    <Col md={6} key={idx} className="mb-3">
-                      <li className="amm-point shadow-sm p-3 rounded-3">
-                        <i className="bi bi-person-badge-fill text-primary me-2"></i> {career}
-                      </li>
-                    </Col>
-                  ))}
-                </ul> */}
 
-                {/* <h3 className="mt-5 mb-3 text-primary">Why Choose Jawaharlal Aviation Institute?</h3>
-                <p>
-                  <strong>The Best Aviation Institute in Kerala & South India.</strong> <br />
-                  Jawaharlal Aviation Institute stands tall as a leader in aviation education, operating under the prestigious Nehru Group of Institutions—a name trusted for academic excellence and professional training.
-                </p>
-                <p><strong>Location:</strong> Lakkidi, near Ottappalam, Kerala <br />A peaceful, well-connected campus ideal for focused learning and professional growth.</p>
-                <p>What Sets Us Apart:</p>
 
-                <ul className="amm-points row">
-                  {[
-                    "Industry-relevant curriculum aligned with current aviation standards",
-                    "Experienced faculty with real-world aviation exposure",
-                    "Strong academic foundation backed by the Nehru Group legacy",
-                    "Career-oriented training with a focus on employability",
-                    "One of the most trusted aviation institutes in South India"
-                  ].map((item, idx) => (
-                    <Col md={6} key={idx} className="mb-3">
-                      <li className="amm-point shadow-sm p-3 rounded-3">
-                        <i className="bi bi-star-fill text-warning me-2"></i> {item}
-                      </li>
-                    </Col>
-                  ))}
-                </ul> */}
 
-                {/* <p>
-                  Build a Career Where Safety Meets Leadership <br />
-                  Aircraft Maintenance Engineering is not just a course—it’s a career pathway into one of the most respected and future-proof industries. If you’re passionate about aviation, technology, and leadership, this program gives you the edge the industry demands.
-                </p> */}
 
-                {/* <p className="text-center"><strong>Admissions Open – Take Off with Confidence</strong><br />
-                  Seats are limited. The aviation industry is waiting for skilled professionals like you.</p> */}
-                {/* <br /> */}
-                {/* <p className="text-center"><strong>Join Jawaharlal Aviation Institute today and become part of India’s aviation growth story.</strong></p> */}
-                {/* <br /> */}
-                {/* <h4 className="text-center">Apply Now | Enquire Today | Start Your Aviation Journey</h4> */}
               </div>
             </Col>
           </Row>
         </Container>
       </section>
+      <Row className="ame-full-section align-items-center">
+        <Col sm={12} md={6} className="text-content">
+          <h2 className="section-title">
+            DGCA Approved AME Program
+          </h2>
+
+          <p className="section-para">
+            In India, the AME course is approved by the Directorate General of Civil Aviation (DGCA), Government of India. The program is designed to give students a strong foundation through classroom learning combined with real-world, hands-on training. Students work directly with actual aircraft, engines, and modern avionics systems, gaining practical experience from the very beginning.
+          </p>
+        </Col>
+
+        <Col sm={12} md={6} className="image-content text-center">
+          <img
+            src={ame2}
+            alt="DGCA Approved AME Training"
+            className="ame-section-image"
+          />
+        </Col>
+      </Row>
+      {/* Specializations */}
+      <Row className="ame-specialization-section">
+        <Col sm={12} className="text-center mb-5">
+          <h2 className="specialization-title">
+            AME Specializations
+          </h2>
+          <p className="specialization-subtitle">
+            Students can choose a specialization based on their interests and strengths
+          </p>
+        </Col>
+
+        <Col sm={12} md={6} className="mb-4">
+          <div className="specialization-card">
+            <div className="icon-circle">
+              <i className="fa-solid fa-gear"></i>
+            </div>
+            <h4>Mechanical (B1.1)</h4>
+            <p>
+              This stream focuses on the physical structure and engine systems of an
+              aircraft, including airframes, engines, hydraulics, landing gear, and
+              other mechanical components.
+            </p>
+          </div>
+        </Col>
+
+        <Col sm={12} md={6} className="mb-4">
+          <div className="specialization-card">
+            <div className="icon-circle">
+              <i className="fa-solid fa-microchip"></i>
+            </div>
+            <h4>Avionics (B2)</h4>
+            <p>
+              This stream deals with the electrical and electronic side of aircraft,
+              such as navigation systems, communication equipment, flight instruments,
+              and advanced control systems.
+            </p>
+          </div>
+        </Col>
+      </Row>
+      {/* ==========Training Hinglights Section============ */}
+      <Row className="ame-highlights-section">
+        <Col sm={12} className="text-center mb-5">
+          <h2 className="highlights-title">
+            From day one,  Jawaharlal Aviation Institute students receive:
+          </h2>
+          <p className="highlights-subtitle">
+            A perfect blend of classroom learning and hands-on aviation training
+          </p>
+        </Col>
+
+        <Col sm={12} md={4} className="mb-4">
+          <div className="highlight-card">
+            <div className="highlight-icon">
+              <i className="fa-solid fa-book-open"></i>
+            </div>
+            <h5> Strong theoretical training</h5>
+            <p>
+              In-depth classroom instruction covering aviation fundamentals,
+              regulations, and aircraft systems to build a solid technical foundation.
+            </p>
+          </div>
+        </Col>
+
+        <Col sm={12} md={4} className="mb-4">
+          <div className="highlight-card">
+            <div className="highlight-icon">
+              <i className="fa-solid fa-screwdriver-wrench"></i>
+            </div>
+            <h5> Extensive hands-on practical experience</h5>
+            <p>
+              Extensive practical training with real tools, components, and
+              maintenance procedures under expert supervision.
+            </p>
+          </div>
+        </Col>
+
+        <Col sm={12} md={4} className="mb-4">
+          <div className="highlight-card">
+            <div className="highlight-icon">
+              <i className="fa-solid fa-plane"></i>
+            </div>
+            <h5>Live exposure to real aircraft, engines, and avionics systems</h5>
+            <p>
+              Direct exposure to real aircraft, engines, and advanced avionics
+              systems—preparing students for real-world aviation environments.
+            </p>
+          </div>
+        </Col>
+
+        <Col sm={12} className="text-center mt-4">
+          <p className="highlights-footer">
+            This perfect blend of classroom learning and practical training ensures students are<strong> industry-ready from the start.</strong>.
+          </p>
+        </Col>
+      </Row>
+
+      {/* ========Career Opportunities========= */}
+      <Row className="ame-career-section align-items-center">
+        <Col sm={12} md={7} className="career-content">
+          <h2 className="career-title">
+            Career Opportunities After AME
+          </h2>
+
+          <p className="career-para">
+            After completing the course and obtaining the DGCA AME License, graduates can build rewarding careers across the aviation industry, including:
+          </p>
+
+          <ul className="career-list">
+            <li>Airlines in India and abroad</li>
+            <li>Aircraft maintenance and repair organizations (MROs)</li>
+            <li>Aircraft manufacturing companies</li>
+            <li>Aviation training institutes</li>
+            <li>International aviation companies</li>
+          </ul>
+
+          <p className="career-footer">
+            With the aviation industry growing rapidly, licensed AMEs are always in demand worldwide. The career offers<strong> job stability</strong>,
+            <strong> global exposure</strong>, and <strong>attractive salary
+              potential</strong>—while playing a direct role in ensuring passenger safety.
+          </p>
+        </Col>
+      </Row>
 
 
+
+
+      {/* ===== FIXED CTA BUTTONS ===== */}
+      <div className="fixed-cta">
+        <a
+          href="https://wa.me/918592884777"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="cta-btn whatsapp"
+        >
+          <i className="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <a href="tel:+919605000005" className="cta-btn phone">
+          <i className="fa-solid fa-phone"></i>
+          <span>Call Now</span>
+        </a>
+        <a href="https://www.jainstitute.com/"
+          target="_blank"
+          className="cta-btn for-More">
+          <i class="fas fa-compass"></i>
+          <span>Explore</span>
+        </a>
+      </div>
+
+      <br />
       {/* ===== FOOTER ===== */}
       <footer className="landing-footer">
         © 2026 Jawaharlal Aviation Institute | All Rights Reserved
