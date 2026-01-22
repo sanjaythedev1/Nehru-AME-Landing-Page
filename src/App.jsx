@@ -1,10 +1,10 @@
 import React, { useEffect } from "react";
 import { Container, Row, Col, Card, Navbar, Nav, Image } from "react-bootstrap";
 import "./App.css";
-import im1 from './assets/Images/im1.jpeg';
-import im2 from './assets/Images/im2.jpeg';
-import ame1 from './assets/Images/ame1.jpg';
-import ame2 from './assets/Images/ame2.jpg';
+import im1 from './assets/Images/im1.webp';
+import im2 from './assets/Images/im2.webp';
+import ame1 from './assets/Images/ame1.webp';
+import ame2 from './assets/Images/ame2.webp';
 
 
 
@@ -64,7 +64,7 @@ function App() {
           {/* Logo */}
           <Navbar.Brand href="#">
             <div className="logo-wrapper">
-              <img src="/MainLogo.png" alt="Jawaharlal Aviation Institute Logo" />
+              <img src="/MainLogo.webp" alt="Jawaharlal Aviation Institute Logo" />
             </div>
           </Navbar.Brand>
 
@@ -88,7 +88,7 @@ function App() {
                     rel="noopener noreferrer"
                     className="text-dark text-decoration-none"
                   >
-                    <span className="whatsApp fw-bold">85928 84777</span>
+                    <span className="whatsApp fw-bold">Chat On WhatsApp</span>
                   </a>
                 </div>
               </div>
@@ -104,11 +104,11 @@ function App() {
                   <small className="text-dark">Phone :</small>
                   <br />
                   <a
-                    href="tel:+919605000005"
+                    href="tel:+919656000005"
                     className="number fw-bold"
                     style={{ fontSize: "15px" }}
                   >
-                    +91 - 9605000005
+                    +91 - 9656000005
                   </a>
                 </div>
               </div>
@@ -444,19 +444,19 @@ function App() {
           <span>WhatsApp</span>
         </a>
 
-        <a href="tel:+919605000005" className="cta-btn phone">
+        <a href="tel:+919656000005" className="cta-btn phone">
           <i className="fa-solid fa-phone"></i>
           <span>Call Now</span>
         </a>
-        <a href="https://www.jainstitute.com/"
+        {/* <a href="https://www.jainstitute.com/"
           target="_blank"
           className="cta-btn for-More">
           <i class="fas fa-compass"></i>
           <span>Explore</span>
-        </a>
+        </a> */}
       </div>
 
-      <br />
+     
       {/* ===== FOOTER ===== */}
       <footer className="landing-footer">
         © 2026 Jawaharlal Aviation Institute | All Rights Reserved

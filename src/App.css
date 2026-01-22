@@ -857,7 +857,7 @@
   padding: 80px 8%;
   background: linear-gradient(rgba(11, 29, 58, 0.75),
       rgba(11, 29, 58, 0.75)),
-    url("/lastimg.jpg") center/cover no-repeat;
+    url("/lastimg.webp") center/cover no-repeat;
   color: #ffffff;
 }
 
