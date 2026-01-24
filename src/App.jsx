@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { Container, Row, Col, Card, Navbar, Nav, Image } from "react-bootstrap";
+import { Container, Row, Col, Card, Navbar, Nav, Image, Button } from "react-bootstrap";
 import "./App.css";
 import im1 from './assets/Images/im1.webp';
 import im2 from './assets/Images/im2.webp';
@@ -56,7 +56,7 @@ function App() {
 
   return (
     <>
-      
+
 
       {/* ===== HEADER ===== */}
       <Navbar expand="lg" className="landing-header bg-light py-3">
@@ -227,7 +227,8 @@ function App() {
 
                 {/* First Paragraph */}
                 <p>
-                  India’s aviation industry is growing at an unprecedented pace, creating strong demand for skilled aircraft maintenance professionals. With expanding airline fleets, new airports, MRO facilities, and stricter safety regulations, the need for trained experts in aircraft maintenance and Engineering has never been greater.
+                  India’s aviation industry is growing at an unprecedented pace, creating strong demand for skilled aircraft maintenance professionals. With expanding airline fleets, new airports, MRO facilities, and stricter safety regulations, the need for trained experts in Aircraft Maintenance Engineering has been greater.
+
                 </p>
                 <p>The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute prepares students for technical and leadership roles at the heart of the aviation industry. Aircraft do not fly on pilots alone—safe and efficient operations depend on precise maintenance planning, regulatory compliance, and expert management.</p>
 
@@ -427,6 +428,14 @@ function App() {
               potential</strong>—while playing a direct role in ensuring passenger safety.
           </p>
         </Col>
+        <Button
+          variant="outline-light"
+          href="https://admissions.nehrucolleges.com/application-form"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Apply Now
+        </Button>
       </Row>
 
 
@@ -456,7 +465,7 @@ function App() {
         </a> */}
       </div>
 
-     
+
       {/* ===== FOOTER ===== */}
       <footer className="landing-footer">
         © 2026 Jawaharlal Aviation Institute | All Rights Reserved
