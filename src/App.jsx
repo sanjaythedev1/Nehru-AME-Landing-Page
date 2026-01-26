@@ -5,6 +5,18 @@ import im1 from './assets/Images/im1.webp';
 import im2 from './assets/Images/im2.webp';
 import ame1 from './assets/Images/ame1.webp';
 import ame2 from './assets/Images/ame2.webp';
+import im4 from './assets/Images/im4.webp';
+import im7 from './assets/Images/im7.webp';
+import im8 from './assets/Images/im8.webp';
+import im9 from './assets/Images/im9.webp';
+import im10 from './assets/Images/im10.webp';
+import im11 from './assets/Images/im11.webp';
+import im13 from './assets/Images/im13.webp';
+import im14 from './assets/Images/im14.webp';
+import im17 from './assets/Images/im17.webp';
+
+
+
 
 
 
@@ -149,16 +161,7 @@ function App() {
                   Aircraft Maintenance <br /> Engineering
                 </h1>
                 <h5 className="text-light"> Your Gateway to a High-Demand Aviation Career Starts here</h5>
-                {/* <p>
-                  Build a high-flying career in aviation with industry-ready
-                  Aircraft Maintenance Engineering programs.
-                </p> */}
 
-                {/* <ul className="hero-points">
-                  <li>DGCA Aligned Curriculum</li>
-                  <li>Hands-on Aircraft Training</li>
-                  <li>Experienced Aviation Faculty</li>
-                </ul> */}
               </Col>
 
               <Col lg={6} md={12}>
@@ -188,168 +191,103 @@ function App() {
         </div>
       </section>
 
-      {/* ===== ABOUT ===== */}
-      {/* <section className="about-section">
-        <Container>
-          <Row className="justify-content-center">
-            <Col lg={10}>
-              <div className="about-card">
-                <h2>Why Choose Aircraft Maintenance Engineering?</h2>
-                <p>
-                  Aircraft Maintenance Engineers ensure safety,
-                  airworthiness, and performance of aircraft through
-                  precision engineering and real-world exposure.
-                </p>
+      {/* ============================================= shape the future with AME=================== */}
+      <section className="ame-hero">
+        <div className="overlay">
+          <Container className="h-100">
+            <Row className="align-items-center h-100">
+              <Col lg={8} md={10} className="hero-content">
+                <h1 className="hero-title">
+                  Shape the Future of Aviation with <br />
+                  <span>Aircraft Maintenance Engineering</span>
+                </h1>
 
-                <div className="features-grid">
-                  <div className="feature-box">✈️ Live Aircraft Training</div>
-                  <div className="feature-box">🛠 Hangar-Based Practical Labs</div>
-                  <div className="feature-box">📘 DGCA / EASA Concepts</div>
-                  <div className="feature-box">🌍 Global Career Pathways</div>
-                </div>
-              </div>
-            </Col>
-          </Row>
-        </Container>
-      </section> */}
-
-      <section className="amm-section py-5">
-        <Container>
-          <Row className="justify-content-center">
-            <Col lg={10}>
-              <div className="about-card shadow-lg p-4 rounded-4">
-                <h2 className="gradient-text text-center mb-4">
-                  Shape the Future of Aviation with Aircraft Maintenance Engineering
-                </h2>
-                {/* <p className="lead-text text-center mb-5">
-                  Your Gateway to a High-Demand Aviation Career Starts here
-                </p> */}
-
-                {/* First Paragraph */}
-                <p>
+                <p className="hero-text ">
                   India’s aviation industry is growing at an unprecedented pace, creating strong demand for skilled aircraft maintenance professionals. With expanding airline fleets, new airports, MRO facilities, and stricter safety regulations, the need for trained experts in Aircraft Maintenance Engineering has been greater.
-
                 </p>
-                <p>The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute prepares students for technical and leadership roles at the heart of the aviation industry. Aircraft do not fly on pilots alone—safe and efficient operations depend on precise maintenance planning, regulatory compliance, and expert management.</p>
 
-                <p>Aircraft Maintenance Engineering (AME) is a license-based profession responsible for the inspection, maintenance, repair, and certification of aircraft, ensuring the safety of aircraft and passengers. Licensed AMEs are required across civil and government aviation sectors in India and abroad, making it a global career.</p>
-
-                <h2>About AME Course (Aircraft Maintenance Engineering)</h2>
-                {/* <p>The AME program combines technical aircraft knowledge with management and regulatory training. Students gain expertise in:</p> */}
-
-                {/* Highlighted List */}
-                {/* <Row className="amm-points-grid mb-4">
-                  {[
-                    "Aircraft maintenance planning and documentation",
-                    "Aviation safety and quality systems",
-                    "Maintenance operations and logistics",
-                    "DGCA and international aviation regulations",
-                    "Airline and MRO management practices",
-                    "Career Opportunities"
-                  ].map((point, idx) => (
-                    <Col md={6} key={idx} className="mb-3">
-                      <div className="amm-point shadow-sm p-3 rounded-3 d-flex align-items-start">
-                        <i className="bi bi-check-circle-fill text-success fs-4 me-3"></i>
-                        <span>{point}</span>
-                      </div>
-                    </Col>
-                  ))}
-                </Row> */}
-
-                {/* <p>
-                  Graduates can work with airlines, MRO organizations, aircraft and parts manufacturing companies, aviation authorities, airports, training institutes, flying clubs, and civil or defence aviation services—wherever aircraft operate, skilled professionals are essential.
+                <p className="hero-text">
+                  The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute prepares students for technical and leadership roles at the heart of the aviation industry. Aircraft do not fly on pilots alone—safe and efficient operations depend on precise maintenance planning, regulatory compliance, and expert management.
                 </p>
-                <h2>Why Jawaharlal Aviation Institute?</h2>
-                <p>Located in Lakkidi near Ottappalam, Kerala, Jawaharlal Aviation Institute operates under the prestigious Nehru Group of Institutions. With an industry-focused curriculum, experienced faculty, and strong academic support, the institute is among the most trusted aviation institutes in South India.</p>
-                <br />
-                <h2>Admissions Open</h2>
-                <h5 className="text-center">Begin your aviation journey with confidence and become part of India’s growing aviation future.</h5> */}
-                <Row>
-                  <Col sm={12} md={6}>
-                    <p className="text-center text-md-start fw-bold">Aircraft Maintenance Engineering (AME) is a unique and highly respected career in aviation that focuses on keeping aircraft safe, reliable, and ready to fly. AME professionals are responsible for inspecting, maintaining, and repairing aircraft, and most importantly, certifying that an aircraft is fit to fly. In fact, no aircraft can take off without approval from a licensed Aircraft Maintenance Engineer.</p>
-                  </Col>
-                  <Col sm={12} md={6}>
-                    <Image
-                      src={ame1}
-                      alt="Aircraft Maintenance Engineering"
-                      fluid
-                      className="ame-image"
-                    />
-                  </Col>
-                </Row>
 
+                <p className="hero-text">
+                  Aircraft Maintenance Engineering (AME) is a license-based profession responsible for the inspection, maintenance, repair, and certification of aircraft, ensuring the safety of aircraft and passengers. Licensed AMEs are required across civil and government aviation sectors in India and abroad, making it a global career.
+                </p>
+              </Col>
+            </Row>
+          </Container>
+        </div>
+      </section>
 
+      {/* ============About Ame============= */}
+      <section className="ame-section">
+        <Container fluid className="h-100">
+          <Row className="h-100 align-items-center">
+            {/* Left side image */}
+            <Col lg={6} md={12} className="ame-image-col">
+              <Image src={im4} alt="Aircraft Maintenance Engineering" fluid />
+            </Col>
 
-
-
-
-              </div>
+            {/* Right side content */}
+            <Col lg={6} md={12} className="ame-content-col">
+              <h2 className="ame-title">About AME Course (Aircraft Maintenance Engineering)</h2>
+              <p className="ame-text">
+                Aircraft Maintenance Engineering (AME) is a unique and highly respected career in aviation that focuses on keeping aircraft safe, reliable, and ready to fly. AME professionals are responsible for inspecting, maintaining, and repairing aircraft, and most importantly, certifying that an aircraft is fit to fly. In fact, no aircraft can take off without approval from a licensed Aircraft Maintenance Engineer.
+              </p>
             </Col>
           </Row>
         </Container>
       </section>
-      <Row className="ame-full-section align-items-center">
-        <Col sm={12} md={6} className="text-content">
-          <h2 className="section-title">
-            DGCA Approved AME Program
-          </h2>
 
-          <p className="section-para">
-            In India, the AME course is approved by the Directorate General of Civil Aviation (DGCA), Government of India. The program is designed to give students a strong foundation through classroom learning combined with real-world, hands-on training. Students work directly with actual aircraft, engines, and modern avionics systems, gaining practical experience from the very beginning.
-          </p>
-        </Col>
-
-        <Col sm={12} md={6} className="image-content text-center">
-          <img
-            src={ame2}
-            alt="DGCA Approved AME Training"
-            className="ame-section-image"
-          />
-        </Col>
-      </Row>
       {/* Specializations */}
       <Row className="ame-specialization-section">
         <Col sm={12} className="text-center mb-5">
-          <h2 className="specialization-title">
-            AME Specializations
-          </h2>
+          <h2 className="specialization-title">AME Specializations</h2>
           <p className="specialization-subtitle">
             Students can choose a specialization based on their interests and strengths
           </p>
         </Col>
 
+        {/* Mechanical */}
         <Col sm={12} md={6} className="mb-4">
           <div className="specialization-card">
-            <div className="icon-circle">
-              <i className="fa-solid fa-gear"></i>
+            <div className="specialization-image">
+              <img
+                src={im14}
+                alt="Mechanical (B1.1)"
+                className="img-fluid"
+              />
             </div>
             <h4>Mechanical (B1.1)</h4>
             <p>
-              This stream focuses on the physical structure and engine systems of an
-              aircraft, including airframes, engines, hydraulics, landing gear, and
-              other mechanical components.
+              This stream focuses on the physical structure and engine systems of an aircraft, including airframes, engines, hydraulics, landing gear, and other mechanical components.
             </p>
           </div>
         </Col>
 
+        {/* Avionics */}
         <Col sm={12} md={6} className="mb-4">
           <div className="specialization-card">
-            <div className="icon-circle">
-              <i className="fa-solid fa-microchip"></i>
+            <div className="specialization-image">
+              <img
+                src={im17}
+                alt="Avionics (B2)"
+                className="img-fluid"
+              />
             </div>
             <h4>Avionics (B2)</h4>
             <p>
-              This stream deals with the electrical and electronic side of aircraft,
-              such as navigation systems, communication equipment, flight instruments,
-              and advanced control systems.
+              This stream deals with the electrical and electronic side of aircraft, such as navigation systems, communication equipment, flight instruments, and advanced control systems.
             </p>
           </div>
         </Col>
       </Row>
+
       {/* ==========Training Hinglights Section============ */}
       <Row className="ame-highlights-section">
         <Col sm={12} className="text-center mb-5">
           <h2 className="highlights-title">
+            <strong className="text-dark">Why Us ?</strong><br />
             From day one,  Jawaharlal Aviation Institute students receive:
           </h2>
           <p className="highlights-subtitle">
@@ -403,6 +341,92 @@ function App() {
         </Col>
       </Row>
 
+      {/* ==========Training and placemnets======= */}
+      <section className="training-placement-parallax">
+        <div className="overlay">
+          <div className="content text-center">
+            <h2 className="placement-title">Training & Placement</h2>
+            <p className="placement-text">
+              Nehru Corporate Placement and Industrial Relations (NCPIR) serves as a high-octane bridge between academic potential and corporate success, a mission exemplified by the JAI 2025-26 results: achieving a 100% placement rate for all 14 applicants (from a total strength of 19) with industry leaders Air Works (10) and TASL (4), where students transition from a 1.5 LPA training stipend to a 4 LPA CTC.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* =====Campus Life=========== */}
+      <section className="campus-life-section">
+        <div className="container">
+          <h2 className="campus-life-title text-center mb-5">Life Beyond Academics</h2>
+
+          <div className="campus-grid">
+            <div className="grid-item large">
+              <img
+                src={im7}
+                alt="Campus Life 1"
+              />
+            </div>
+
+            <div className="grid-item">
+              <img
+                src={im8}
+                alt="Campus Life 2"
+              />
+            </div>
+
+            <div className="grid-item tall">
+              <img
+                src={im9}
+                alt="Campus Life 3"
+              />
+            </div>
+
+            <div className="grid-item">
+              <img
+                src={im10}
+                alt="Campus Life 4"
+              />
+            </div>
+
+            <div className="grid-item wide">
+              <img
+                src={im11}
+                alt="Campus Life 5"
+              />
+            </div>
+            <div className="grid-item wide">
+              <img
+                src={im13}
+                alt="Campus Life 5"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+      <Row className="ame-full-section align-items-center">
+        <Col sm={12} md={6} className="text-content">
+          <h2 className="section-title">
+            DGCA Approved AME Program
+          </h2>
+
+          <p className="section-para">
+            In India, the AME course is approved by the Directorate General of Civil Aviation (DGCA), Government of India. The program is designed to give students a strong foundation through classroom learning combined with real-world, hands-on training. Students work directly with actual aircraft, engines, and modern avionics systems, gaining practical experience from the very beginning.
+          </p>
+        </Col>
+
+        <Col sm={12} md={6} className="image-content text-center">
+          <img
+            src={ame2}
+            alt="DGCA Approved AME Training"
+            className="ame-section-image"
+          />
+        </Col>
+      </Row>
+
+
+
       {/* ========Career Opportunities========= */}
       <Row className="ame-career-section align-items-center">
         <Col sm={12} md={7} className="career-content">
@@ -415,11 +439,11 @@ function App() {
           </p>
 
           <ul className="career-list">
-            <li>Airlines in India and abroad</li>
-            <li>Aircraft maintenance and repair organizations (MROs)</li>
-            <li>Aircraft manufacturing companies</li>
-            <li>Aviation training institutes</li>
-            <li>International aviation companies</li>
+            <li><span className="text-warning">*</span> Airlines in India and abroad</li>
+            <li><span className="text-warning">*</span> Aircraft maintenance and repair organizations (MROs)</li>
+            <li><span className="text-warning">*</span> Aircraft manufacturing companies</li>
+            <li><span className="text-warning">*</span> Aviation training institutes</li>
+            <li><span className="text-warning">*</span> International aviation companies</li>
           </ul>
 
           <p className="career-footer">
