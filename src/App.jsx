@@ -10,7 +10,7 @@ import im7 from './assets/Images/im7.webp';
 import im8 from './assets/Images/im8.webp';
 import im9 from './assets/Images/im9.webp';
 import im10 from './assets/Images/im10.webp';
-import im11 from './assets/Images/im11.webp';
+import onam from './assets/Images/onam.webp';
 import im13 from './assets/Images/im13.webp';
 import im14 from './assets/Images/im14.webp';
 import im17 from './assets/Images/im17.webp';
@@ -166,7 +166,7 @@ function App() {
 
               <Col lg={6} md={12}>
                 <Card className="form-card">
-                  <h4 className="text-center mb-3">Admissions Open 2026</h4>
+                  <h4 className="text-center mb-3 fw-bold text-warning">Admissions Open 2026</h4>
                   <div
                     className="npf_wgts"
                     data-height="420px"
@@ -389,7 +389,7 @@ function App() {
 
             <div className="grid-item wide">
               <img
-                src={im11}
+                src={onam}
                 alt="Campus Life 5"
               />
             </div>
@@ -492,7 +492,67 @@ function App() {
 
       {/* ===== FOOTER ===== */}
       <footer className="landing-footer">
-        © 2026 Jawaharlal Aviation Institute | All Rights Reserved
+        <Container>
+          <Row className="align-items-center gy-4">
+
+            {/* Left: Institute Info */}
+            <Col md={4} className="footer-brand text-md-start text-center">
+              <h4 className="footer-title">
+                Jawaharlal <br /> Aviation Institute
+              </h4>
+              <p className="footer-address">
+                Jawahar Gardens, Lakkidi <br />
+                Palakkad, Kerala
+              </p>
+            </Col>
+
+            {/* Center: Logo */}
+            <Col md={4} className="footer-logo text-center">
+              {/* Placeholder logo */}
+              <div className="logo-placeholder">
+               <img src="/Mlogo.png" alt=""  className="footer-logo-img" />
+              </div>
+            </Col>
+
+            {/* Right: Contact */}
+            <Col md={4} className="footer-contact text-md-end text-center">
+              <h5 className="footer-heading">Get in Touch</h5>
+
+              <div className="footer-icons justify-content-md-end justify-content-center">
+                <a
+                  href="https://wa.me/918592884777"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-decoration-none"
+                >
+                  <i className="fa-brands fa-whatsapp"></i>
+                </a>
+
+                <a
+                  href="tel:+919656000005"
+                  className="text-decoration-none"
+                >
+                  <i className="fa-solid fa-phone"></i>
+                </a>
+
+                <a
+                  href="mailto:admissionenquiry@nehrucolleges.com"
+                  className="text-decoration-none"
+                >
+                  <i className="fa-solid fa-envelope"></i>
+                </a>
+              </div>
+            </Col>
+
+          </Row>
+
+          {/* Bottom bar */}
+          <Row>
+            <Col className="footer-bottom text-center">
+              © {new Date().getFullYear()} Jawaharlal Aviation Institute. All Rights Reserved.
+            </Col>
+          </Row>
+        </Container>
       </footer>
     </>
   );
