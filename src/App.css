@@ -1374,3 +1374,31 @@
   }
 }
 
+/* =========Marque========= */
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  background-color: var( --primary-dark);
+  color: #fff;
+  padding: 10px 0;
+  position: relative;
+}
+
+.marquee-text {
+  display: inline-block;
+  white-space: nowrap;
+  padding-left: 100%;
+  animation: marquee 30s linear infinite;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0%);
+  }
+
+  100% {
+    transform: translateX(-100%);
+  }
+}

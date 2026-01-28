@@ -1,5 +1,5 @@
 import React, { useEffect } from "react";
-import { Container, Row, Col, Card, Navbar, Nav, Image, Button } from "react-bootstrap";
+import { Container, Row, Col, Card, Navbar, Nav, Image, Button, Ratio } from "react-bootstrap";
 import "./App.css";
 import im1 from './assets/Images/im1.webp';
 import im2 from './assets/Images/im2.webp';
@@ -144,7 +144,11 @@ function App() {
           </Navbar.Collapse>
         </Container>
       </Navbar>
-
+      <div className="marquee-container">
+        <div className="marquee-text">
+         📢 Admissions Open for the Academic Year 2026–27 — Book Your Seat Now 🎓
+        </div>
+      </div>
 
       {/* ===== HERO SECTION ===== */}
       <section className="hero-section">
@@ -403,6 +407,45 @@ function App() {
         </div>
       </section>
 
+      {/* === Youtube Section === */}
+      <Container className="my-4">
+        <Row className="g-4">
+          <Col xs={12} md={4}>
+            <Ratio aspectRatio="16x9">
+              <iframe
+                src="https://www.youtube.com/embed/IzB9kez_SgA"
+                title="YouTube video 1"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </Ratio>
+          </Col>
+
+          <Col xs={12} md={4}>
+            <Ratio aspectRatio="16x9">
+              <iframe
+                src="https://www.youtube.com/embed/0EmfhlkdAKE"
+                title="YouTube video 2"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </Ratio>
+          </Col>
+
+          <Col xs={12} md={4}>
+            <Ratio aspectRatio="16x9">
+              <iframe
+                src="https://www.youtube.com/embed/mAWweOZfk4k"
+                title="YouTube video 3"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </Ratio>
+          </Col>
+        </Row>
+      </Container>
+
+
 
 
       <Row className="ame-full-section align-items-center">
@@ -454,12 +497,13 @@ function App() {
         </Col>
         <Button
           variant="outline-light"
-          href="https://admissions.nehrucolleges.com/application-form"
-          target="_blank"
-          rel="noopener noreferrer"
+          onClick={() =>
+            window.scrollTo({ top: 0, behavior: "smooth" })
+          }
         >
           Apply Now
         </Button>
+
       </Row>
 
 
@@ -510,7 +554,7 @@ function App() {
             <Col md={4} className="footer-logo text-center">
               {/* Placeholder logo */}
               <div className="logo-placeholder">
-               <img src="/Mlogo.png" alt=""  className="footer-logo-img" />
+                <img src="/Mlogo.png" alt="" className="footer-logo-img" />
               </div>
             </Col>
 
