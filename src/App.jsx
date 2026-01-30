@@ -164,7 +164,7 @@ function App() {
                 <h1>
                   Aircraft Maintenance <br /> Engineering
                 </h1>
-                <h5 className="text-light"> Your Gateway to a High-Demand Aviation Career Starts here</h5>
+                <h5 className="text-warning fw-bold"> • Precision • Safety • Excellence</h5>
 
               </Col>
 
@@ -174,7 +174,7 @@ function App() {
                   <div
                     className="npf_wgts"
                     data-height="420px"
-                    data-w="657c3686d5adc453e9a2d938225d5140"
+                    data-w="dfae6dd9d0d2763fa5be2fe648e1c9f3"
                   />
                 </Card>
               </Col>
@@ -185,15 +185,7 @@ function App() {
       {/* Nia chatboat */}
       <div class="npf_chatbots" data-w="0fca52625bf54614b68c6a2512473068" style={{ display: 'none' }}></div>
 
-      {/* ===== PARALLAX ===== */}
-      <section
-        className="parallax-section"
-        style={{ backgroundImage: `url(${im2})` }}
-      >
-        <div className="parallax-text">
-          Precision • Safety • Excellence
-        </div>
-      </section>
+     
 
       {/* ============================================= shape the future with AME=================== */}
       <section className="ame-hero">
@@ -221,26 +213,6 @@ function App() {
             </Row>
           </Container>
         </div>
-      </section>
-
-      {/* ============About Ame============= */}
-      <section className="ame-section">
-        <Container fluid className="h-100">
-          <Row className="h-100 align-items-center">
-            {/* Left side image */}
-            <Col lg={6} md={12} className="ame-image-col">
-              <Image src={im4} alt="Aircraft Maintenance Engineering" fluid />
-            </Col>
-
-            {/* Right side content */}
-            <Col lg={6} md={12} className="ame-content-col">
-              <h2 className="ame-title">About AME Course (Aircraft Maintenance Engineering)</h2>
-              <p className="ame-text">
-                Aircraft Maintenance Engineering (AME) is a unique and highly respected career in aviation that focuses on keeping aircraft safe, reliable, and ready to fly. AME professionals are responsible for inspecting, maintaining, and repairing aircraft, and most importantly, certifying that an aircraft is fit to fly. In fact, no aircraft can take off without approval from a licensed Aircraft Maintenance Engineer.
-              </p>
-            </Col>
-          </Row>
-        </Container>
       </section>
 
       {/* Specializations */}
@@ -350,8 +322,8 @@ function App() {
         <div className="overlay">
           <div className="content text-center">
             <h2 className="placement-title">Training & Placement</h2>
-            <p className="placement-text">
-              Nehru Corporate Placement and Industrial Relations (NCPIR) serves as a high-octane bridge between academic potential and corporate success, a mission exemplified by the JAI 2025-26 results: achieving a 100% placement rate for all 14 applicants (from a total strength of 19) with industry leaders Air Works (10) and TASL (4), where students transition from a 1.5 LPA training stipend to a 4 LPA CTC.
+            <p className="placement-text fw-bold fs-2">
+              Nehru Corporate Placement and Industrial Relations (NCPIR) serves as a high-octane bridge between academic potential and corporate success, a mission exemplified by the JAI 2025-26 results achieving a 100% placement rate. 
             </p>
           </div>
         </div>
@@ -483,7 +455,7 @@ function App() {
 
           <ul className="career-list">
             <li><span className="text-warning">*</span> Airlines in India and abroad</li>
-            <li><span className="text-warning">*</span> Aircraft maintenance and repair organizations (MROs)</li>
+            <li><span className="text-warning">*</span> Aircraft Maintenance Repair and Overhaul (MROs)</li>
             <li><span className="text-warning">*</span> Aircraft manufacturing companies</li>
             <li><span className="text-warning">*</span> Aviation training institutes</li>
             <li><span className="text-warning">*</span> International aviation companies</li>
@@ -525,12 +497,7 @@ function App() {
           <i className="fa-solid fa-phone"></i>
           <span>Call Now</span>
         </a>
-        {/* <a href="https://www.jainstitute.com/"
-          target="_blank"
-          className="cta-btn for-More">
-          <i class="fas fa-compass"></i>
-          <span>Explore</span>
-        </a> */}
+      
       </div>
 
 
