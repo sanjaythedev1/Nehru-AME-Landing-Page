@@ -113,6 +113,7 @@ const ThankyouPage = () => {
                                     <div className=" d-grid flex-column flex-md-row justify-content-evenly align-items-center gap-2">
 
                                         {/* Optional Button */}
+                                        <h6>Explore Our College</h6>
                                         <Button
                                             variant="warning" size="lg"
                                             href="https://www.jainstitute.com/"
