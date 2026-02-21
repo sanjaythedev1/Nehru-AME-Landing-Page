@@ -138,7 +138,7 @@ const LandingPage = () => {
                                 <h1>
                                     Aircraft Maintenance <br /> Engineering
                                 </h1>
-                                <h5 className="text-warning fw-bold"> • Precision • Safety • Excellence</h5>
+                                <h5 > • Precision • Safety • Excellence</h5>
 
                             </Col>
 
@@ -167,7 +167,7 @@ const LandingPage = () => {
                     <Container className="h-100">
                         <Row className="align-items-center h-100">
                             <Col lg={8} md={10} className="hero-content">
-                                <h1 className="hero-title">
+                                <h1 className="hero-title pt-5">
                                     Shape the Future of Aviation with <br />
                                     <span>Aircraft Maintenance Engineering</span>
                                 </h1>
@@ -180,7 +180,7 @@ const LandingPage = () => {
                                     The Aircraft Maintenance Engineering (AME) Course at Jawaharlal Aviation Institute prepares students for technical and leadership roles at the heart of the aviation industry. Aircraft do not fly on pilots alone—safe and efficient operations depend on precise maintenance planning, regulatory compliance, and expert management.
                                 </p>
 
-                                <p className="hero-text">
+                                <p className="hero-text pb-5">
                                     Aircraft Maintenance Engineering (AME) is a license-based profession responsible for the inspection, maintenance, repair, and certification of aircraft, ensuring the safety of aircraft and passengers. Licensed AMEs are required across civil and government aviation sectors in India and abroad, making it a global career.
                                 </p>
                             </Col>

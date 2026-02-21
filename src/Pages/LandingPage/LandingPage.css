@@ -113,6 +113,11 @@
     color: #fff;
 }
 
+.hero-content h5 {
+    color: var(--light-yellow);
+    font-weight: 600;
+}
+
 .hero-content p {
     font-size: 1.2rem;
     color: #f1f1f1;
@@ -1116,6 +1121,7 @@
     font-weight: 700;
     margin-bottom: 1.5rem;
     line-height: 1.2;
+    text-align: center;
 }
 
 .hero-title span {
@@ -1131,6 +1137,7 @@
     font-size: 1.05rem;
     line-height: 1.8;
     margin-bottom: 1rem;
+    text-align: start;
 }
 
 /* Responsive tweaks */
@@ -1143,6 +1150,15 @@
         font-size: 0.95rem;
         text-align: center;
     }
+
+    .hero-content h1 {
+        text-align: center;
+    }
+
+    .hero-content h5 {
+        text-align: center;
+    }
+
 }
 
 /* Desktop center alignment */
@@ -1160,6 +1176,15 @@
         margin-left: auto;
         margin-right: auto;
     }
+
+    .hero-content h1 {
+        text-align: center;
+    }
+
+    .hero-content h5 {
+        text-align: center;
+    }
+
 }
 
 /* ===========About Ame section=========== */
