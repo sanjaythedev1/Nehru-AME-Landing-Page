@@ -306,7 +306,7 @@ const LandingPage = () => {
             {/* =====Campus Life=========== */}
             <section className="campus-life-section">
                 <div className="container">
-                    <h2 className="campus-life-title text-center mb-5">Life Beyond Academics</h2>
+                    <h2 className="campus-life-title text-center mb-5">Life Beyond Academics </h2>
 
                     <div className="campus-grid">
                         <div className="grid-item large">
