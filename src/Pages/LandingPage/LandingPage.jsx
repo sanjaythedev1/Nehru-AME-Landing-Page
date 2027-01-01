@@ -144,7 +144,7 @@ const LandingPage = () => {
 
                             <Col lg={6} md={12}>
                                 <Card className="form-card">
-                                    <h4 className="text-center mb-3 fw-bold text-warning">Admissions Open 2026</h4>
+                                    <h4 className="text-center mb-3 fw-bold text-warning">Admissions Open 2027</h4>
                                     <div
                                         className="npf_wgts"
                                         data-height="420px"
