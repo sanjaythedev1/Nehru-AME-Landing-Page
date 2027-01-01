@@ -6,12 +6,12 @@ import im2 from '../../assets/Images/im2.webp';
 import ame1 from '../../assets/Images/ame1.webp';
 import ame2 from '../../assets/Images/ame2.webp';
 import im4 from '../../assets/Images/im4.webp';
-import im7 from '../../assets/Images/im7.webp';
-import im8 from '../../assets/Images/im8.webp';
-import im9 from '../../assets/Images/im9.webp';
-import im10 from '../../assets/Images/im10.webp';
-import onam from '../../assets/Images/onam.webp';
-import im13 from '../../assets/Images/im13.webp';
+import im7 from '../../assets/Images/im18.webp';
+import im8 from '../../assets/Images/im19.webp';
+import im9 from '../../assets/Images/im21.jpg';
+import im10 from '../../assets/Images/im22.webp';
+import onam from '../../assets/Images/im20.webp';
+import im13 from '../../assets/Images/im23.webp';
 import im14 from '../../assets/Images/im14.webp';
 import im17 from '../../assets/Images/im17.webp';
 
@@ -120,7 +120,7 @@ const LandingPage = () => {
             </Navbar>
             <div className="marquee-container">
                 <div className="marquee-text">
-                    📢 Admissions Open for the Academic Year 2026–27 — Book Your Seat Now 🎓
+                    📢 Admissions Open for the Academic Year 2027-28 — Book Your Seat Now 🎓
                 </div>
             </div>
 
@@ -354,28 +354,45 @@ const LandingPage = () => {
             </section>
 
             {/* === Youtube Section === */}
+
             <Container className="my-4">
                 <Row className="g-4">
-                    <Col xs={12} md={4}>
-                        <Ratio aspectRatio="16x9">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/9u_qNB316xo?si=kgd93krxUyvVhZi6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </Ratio>
-                    </Col>
-
+                    {/* Video 1 */}
                     <Col xs={12} md={4}>
                         <Ratio aspectRatio="16x9">
                             <iframe
-                                src="https://www.youtube.com/embed/0EmfhlkdAKE"
-                                title="YouTube video 2"
-                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                src="https://www.youtube.com/embed/JLNFcZ5mOHE?si=5Sl0_4MczapgSreL"
+                                title="YouTube video 1"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
                                 allowFullScreen
                             />
                         </Ratio>
                     </Col>
 
+                    {/* Video 2 */}
                     <Col xs={12} md={4}>
                         <Ratio aspectRatio="16x9">
-                            <iframe width="560" height="315" src="https://www.youtube.com/embed/_gWkthsWvpg?si=_rr8rApu43Z23yNU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                            <iframe
+                                src="https://www.youtube.com/embed/LgP_6CdwpRk?si=nlBig3R3pF6I4r1e"
+                                title="YouTube video 2"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                                allowFullScreen
+                            />
+                        </Ratio>
+                    </Col>
+
+                    {/* Video 3 */}
+                    <Col xs={12} md={4}>
+                        <Ratio aspectRatio="16x9">
+                            <iframe
+                                src="https://www.youtube.com/embed/oAdBVeBdHR0?si=uWqCH8I-eh2VZIrK"
+                                title="YouTube video 3"
+                                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                                referrerPolicy="strict-origin-when-cross-origin"
+                                allowFullScreen
+                            />
                         </Ratio>
                     </Col>
                 </Row>
