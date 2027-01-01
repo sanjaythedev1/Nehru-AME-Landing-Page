@@ -6,12 +6,12 @@ import im2 from '../../assets/Images/im2.webp';
 import ame1 from '../../assets/Images/ame1.webp';
 import ame2 from '../../assets/Images/ame2.webp';
 import im4 from '../../assets/Images/im4.webp';
-import im7 from '../../assets/Images/im18.webp';
-import im8 from '../../assets/Images/im19.webp';
-import im9 from '../../assets/Images/im21.jpg';
-import im10 from '../../assets/Images/im22.webp';
-import onam from '../../assets/Images/im20.webp';
-import im13 from '../../assets/Images/im23.webp';
+import im7 from '../../assets/Images/20261.webp'
+import im8 from '../../assets/Images/20262.webp'
+import im9 from '../../assets/Images/20265.webp'
+import im10 from '../../assets/Images/20264.jpg'
+import im13 from '../../assets/Images/20266.webp'
+import onam from '../../assets/Images/20263.webp'
 import im14 from '../../assets/Images/im14.webp';
 import im17 from '../../assets/Images/im17.webp';
 
